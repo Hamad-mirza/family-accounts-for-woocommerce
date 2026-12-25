@@ -1,0 +1,514 @@
+# Copyright (C) 2026 Muhammad Hamad
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Family Accounts for WooCommerce 2.4.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/family-accounts-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-25T10:38:57+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: family-accounts-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: family-accounts-for-woocommerce.php
+msgid "Family Accounts for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: family-accounts-for-woocommerce.php
+msgid "https://github.com/Hamad-mirza/"
+msgstr ""
+
+#. Description of the plugin
+#: family-accounts-for-woocommerce.php
+msgid "Parents register their children, manage them on one page, and choose which child each order is for at checkout. Replaces WC Child Subscription Manager and WC Child Order Assignment."
+msgstr ""
+
+#. Author of the plugin
+#: family-accounts-for-woocommerce.php
+msgid "Muhammad Hamad"
+msgstr ""
+
+#. Author URI of the plugin
+#: family-accounts-for-woocommerce.php
+msgid "https://mrhammad.com"
+msgstr ""
+
+#: family-accounts-for-woocommerce.php:90
+msgid "Family Accounts for WooCommerce needs WooCommerce to be installed and active. It is switched off until then; no data has been changed."
+msgstr ""
+
+#: includes/class-fawc-account.php:78
+#: includes/class-fawc-children.php:39
+#: includes/class-fawc-children.php:41
+msgid "Children"
+msgstr ""
+
+#: includes/class-fawc-admin.php:55
+msgid "Child’s name"
+msgstr ""
+
+#: includes/class-fawc-admin.php:62
+msgid "Parent and details"
+msgstr ""
+
+#: includes/class-fawc-admin.php:82
+msgid "Parent account"
+msgstr ""
+
+#: includes/class-fawc-admin.php:84
+msgid "Search by name or email…"
+msgstr ""
+
+#: includes/class-fawc-admin.php:89
+msgid "Only this customer can see the child and choose them at checkout."
+msgstr ""
+
+#: includes/class-fawc-admin.php:93
+msgid "Relationship to the child"
+msgstr ""
+
+#: includes/class-fawc-admin.php:96
+#: includes/class-fawc-admin.php:111
+msgid "Not set"
+msgstr ""
+
+#: includes/class-fawc-admin.php:104
+#: includes/class-fawc-admin.php:191
+#: includes/class-fawc-page.php:306
+#: includes/class-fawc-page.php:321
+#: includes/class-fawc-page.php:417
+#: includes/class-fawc-quick-add.php:79
+msgid "Date of birth"
+msgstr ""
+
+#: includes/class-fawc-admin.php:108
+#: includes/class-fawc-admin.php:193
+#: includes/class-fawc-page.php:307
+#: includes/class-fawc-page.php:322
+#: includes/class-fawc-page.php:421
+#: includes/class-fawc-quick-add.php:83
+msgid "Gender"
+msgstr ""
+
+#: includes/class-fawc-admin.php:119
+#: includes/class-fawc-admin.php:192
+#: includes/class-fawc-page.php:308
+#: includes/class-fawc-page.php:323
+msgid "Age"
+msgstr ""
+
+#: includes/class-fawc-admin.php:122
+msgid "Worked out automatically when there is a date of birth."
+msgstr ""
+
+#: includes/class-fawc-admin.php:126
+#: includes/class-fawc-admin.php:194
+#: includes/class-fawc-page.php:309
+#: includes/class-fawc-page.php:324
+#: includes/class-fawc-page.php:434
+#: includes/class-fawc-quick-add.php:92
+msgid "Club"
+msgstr ""
+
+#. translators: %d: user ID.
+#: includes/class-fawc-admin.php:177
+#, php-format
+msgid "Deleted user #%d"
+msgstr ""
+
+#: includes/class-fawc-admin.php:188
+#: includes/class-fawc-page.php:304
+#: includes/class-fawc-page.php:319
+#: includes/class-fawc-page.php:404
+#: includes/class-fawc-quick-add.php:66
+msgid "Name"
+msgstr ""
+
+#: includes/class-fawc-admin.php:189
+msgid "Parent"
+msgstr ""
+
+#: includes/class-fawc-admin.php:190
+msgid "Relationship"
+msgstr ""
+
+#: includes/class-fawc-admin.php:195
+msgid "Date"
+msgstr ""
+
+#: includes/class-fawc-admin.php:212
+msgid "Not assigned"
+msgstr ""
+
+#: includes/class-fawc-admin.php:254
+msgid "No parent assigned"
+msgstr ""
+
+#: includes/class-fawc-admin.php:296
+#: includes/class-fawc-admin.php:342
+msgid "Family Accounts settings"
+msgstr ""
+
+#: includes/class-fawc-admin.php:296
+msgid "Settings"
+msgstr ""
+
+#: includes/class-fawc-admin.php:348
+msgid "Manage Children page"
+msgstr ""
+
+#: includes/class-fawc-admin.php:356
+msgid "Select a page"
+msgstr ""
+
+#: includes/class-fawc-admin.php:361
+msgid "The page must contain the [wc_my_children] shortcode. The addresses /children/ and /manage-children/ both lead to it."
+msgstr ""
+
+#: includes/class-fawc-admin.php:363
+msgid "The shortcode was not found on this page."
+msgstr ""
+
+#: includes/class-fawc-admin.php:368
+#: includes/class-fawc-admin.php:371
+msgid "Training categories"
+msgstr ""
+
+#: includes/class-fawc-admin.php:377
+msgid "Parents choose a child when the cart has a subscription or a product from a ticked category. Subcategories are included. Other orders are not asked. If nothing is ticked, every order is asked."
+msgstr ""
+
+#: includes/class-fawc-admin.php:384
+msgid "Migration from the old plugins"
+msgstr ""
+
+#: includes/class-fawc-admin.php:395
+msgid "Run migration again"
+msgstr ""
+
+#: includes/class-fawc-admin.php:396
+msgid "Safe to repeat. It only fills in what is missing."
+msgstr ""
+
+#. translators: 1: category name, 2: number of products.
+#: includes/class-fawc-admin.php:418
+#, php-format
+msgid "%1$s (%2$d)"
+msgstr ""
+
+#. translators: %d: number of children.
+#: includes/class-fawc-admin.php:434
+#, php-format
+msgid "Children found and kept: %d"
+msgstr ""
+
+#. translators: %d: number of children.
+#: includes/class-fawc-admin.php:436
+#, php-format
+msgid "Children linked back to their parent: %d"
+msgstr ""
+
+#. translators: %d: number of children.
+#: includes/class-fawc-admin.php:438
+#, php-format
+msgid "Children that need a parent assigned: %d"
+msgstr ""
+
+#. translators: %d: number of orders.
+#: includes/class-fawc-admin.php:440
+#, php-format
+msgid "Older orders and subscriptions updated: %d"
+msgstr ""
+
+#. translators: %d: number of orders.
+#: includes/class-fawc-admin.php:444
+#, php-format
+msgid "Older orders that could not be matched to a child: %d"
+msgstr ""
+
+#: includes/class-fawc-admin.php:447
+msgid "Older orders are still being updated in the background."
+msgstr ""
+
+#: includes/class-fawc-admin.php:458
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-fawc-admin.php:474
+msgid "Family Accounts replaces WC Child Subscription Manager and WC Child Order Assignment. Please deactivate them: running them together shows the child field twice and makes children’s data public again."
+msgstr ""
+
+#. translators: %s: version number.
+#: includes/class-fawc-admin.php:479
+#, php-format
+msgid "Family Accounts needs WooCommerce %s or newer to show the child field in the block checkout."
+msgstr ""
+
+#: includes/class-fawc-admin.php:483
+msgid "Family Accounts asks for a child on every order until you choose which product categories are training."
+msgstr ""
+
+#: includes/class-fawc-admin.php:483
+msgid "Choose categories"
+msgstr ""
+
+#: includes/class-fawc-admin.php:501
+msgid "Some children have no parent account, so no customer can see or choose them."
+msgstr ""
+
+#: includes/class-fawc-admin.php:501
+msgid "Assign parents"
+msgstr ""
+
+#: includes/class-fawc-checkout.php:54
+msgid "Buying for your child? Add them here, or continue without."
+msgstr ""
+
+#: includes/class-fawc-checkout.php:70
+#: includes/class-fawc-checkout.php:172
+msgid "Select a child"
+msgstr ""
+
+#: includes/class-fawc-checkout.php:80
+msgid "Select Child"
+msgstr ""
+
+#: includes/class-fawc-checkout.php:86
+#: includes/class-fawc-checkout.php:170
+msgid "Assign this order to a child"
+msgstr ""
+
+#: includes/class-fawc-checkout.php:119
+#: includes/class-fawc-checkout.php:247
+msgid "Please select a child for this order."
+msgstr ""
+
+#: includes/class-fawc-checkout.php:171
+msgid "Assign this order to a child (optional)"
+msgstr ""
+
+#: includes/class-fawc-checkout.php:224
+msgid "Whether the cart holds something bought for a child."
+msgstr ""
+
+#: includes/class-fawc-children.php:40
+#: includes/class-fawc-orders.php:154
+#: includes/class-fawc-orders.php:158
+msgid "Child"
+msgstr ""
+
+#: includes/class-fawc-children.php:42
+msgid "All Children"
+msgstr ""
+
+#: includes/class-fawc-children.php:43
+msgid "Add New"
+msgstr ""
+
+#: includes/class-fawc-children.php:44
+msgid "Add New Child"
+msgstr ""
+
+#: includes/class-fawc-children.php:45
+#: includes/class-fawc-page.php:399
+msgid "Edit Child"
+msgstr ""
+
+#: includes/class-fawc-children.php:46
+msgid "Search Children"
+msgstr ""
+
+#: includes/class-fawc-children.php:47
+msgid "No children found."
+msgstr ""
+
+#: includes/class-fawc-children.php:48
+msgid "No children found in Trash."
+msgstr ""
+
+#: includes/class-fawc-children.php:205
+msgid "Male"
+msgstr ""
+
+#: includes/class-fawc-children.php:206
+msgid "Female"
+msgstr ""
+
+#: includes/class-fawc-children.php:219
+msgid "Mother"
+msgstr ""
+
+#: includes/class-fawc-children.php:220
+msgid "Father"
+msgstr ""
+
+#: includes/class-fawc-children.php:221
+msgid "Grandparent"
+msgstr ""
+
+#: includes/class-fawc-children.php:222
+msgid "Aunt"
+msgstr ""
+
+#: includes/class-fawc-children.php:223
+msgid "Uncle"
+msgstr ""
+
+#: includes/class-fawc-children.php:224
+msgid "Brother or sister"
+msgstr ""
+
+#: includes/class-fawc-children.php:225
+msgid "Legal guardian"
+msgstr ""
+
+#: includes/class-fawc-children.php:226
+msgid "Other"
+msgstr ""
+
+#: includes/class-fawc-orders.php:94
+msgid "Assigned child:"
+msgstr ""
+
+#: includes/class-fawc-orders.php:121
+#: includes/class-fawc-orders.php:139
+msgid "Child:"
+msgstr ""
+
+#: includes/class-fawc-page.php:113
+msgid "Manage Children"
+msgstr ""
+
+#: includes/class-fawc-page.php:185
+msgid "Your session has expired. Please try again."
+msgstr ""
+
+#: includes/class-fawc-page.php:191
+msgid "That child could not be found in your account."
+msgstr ""
+
+#: includes/class-fawc-page.php:221
+#: includes/class-fawc-quick-add.php:60
+#: includes/class-fawc-quick-add.php:120
+msgid "The child could not be saved. Please try again."
+msgstr ""
+
+#: includes/class-fawc-page.php:247
+msgid "Please enter the child’s name."
+msgstr ""
+
+#: includes/class-fawc-page.php:250
+msgid "Please enter a valid date of birth that is not in the future."
+msgstr ""
+
+#. translators: %s: link to the login page.
+#: includes/class-fawc-page.php:280
+#, php-format
+msgid "Please %s to manage your children."
+msgstr ""
+
+#: includes/class-fawc-page.php:281
+msgid "log in"
+msgstr ""
+
+#: includes/class-fawc-page.php:296
+msgid "My Children"
+msgstr ""
+
+#: includes/class-fawc-page.php:305
+#: includes/class-fawc-page.php:320
+msgid "You are their"
+msgstr ""
+
+#: includes/class-fawc-page.php:310
+msgid "Actions"
+msgstr ""
+
+#: includes/class-fawc-page.php:326
+msgid "Edit"
+msgstr ""
+
+#. translators: %s: child's name.
+#: includes/class-fawc-page.php:327
+#, php-format
+msgid "Delete %s? Past orders will keep the name."
+msgstr ""
+
+#: includes/class-fawc-page.php:331
+msgid "Delete"
+msgstr ""
+
+#: includes/class-fawc-page.php:339
+msgid "You have not added any children yet."
+msgstr ""
+
+#: includes/class-fawc-page.php:358
+msgid "Child added."
+msgstr ""
+
+#: includes/class-fawc-page.php:359
+msgid "Child updated."
+msgstr ""
+
+#: includes/class-fawc-page.php:360
+msgid "Child deleted."
+msgstr ""
+
+#: includes/class-fawc-page.php:370
+msgid "Return to checkout"
+msgstr ""
+
+#: includes/class-fawc-page.php:399
+#: includes/class-fawc-page.php:438
+msgid "Add Child"
+msgstr ""
+
+#: includes/class-fawc-page.php:408
+#: includes/class-fawc-quick-add.php:70
+msgid "Your relationship to the child"
+msgstr ""
+
+#: includes/class-fawc-page.php:410
+#: includes/class-fawc-quick-add.php:72
+msgid "Select relationship"
+msgstr ""
+
+#: includes/class-fawc-page.php:423
+#: includes/class-fawc-quick-add.php:85
+msgid "Select gender"
+msgstr ""
+
+#: includes/class-fawc-page.php:430
+msgid "Age (worked out for you if you enter a date of birth)"
+msgstr ""
+
+#: includes/class-fawc-page.php:438
+msgid "Update Child"
+msgstr ""
+
+#: includes/class-fawc-page.php:440
+#: includes/class-fawc-quick-add.php:97
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-fawc-quick-add.php:51
+msgid "+ Add a child"
+msgstr ""
+
+#: includes/class-fawc-quick-add.php:61
+msgid "Add a child"
+msgstr ""
+
+#: includes/class-fawc-quick-add.php:96
+msgid "Save child"
+msgstr ""
+
+#: includes/class-fawc-quick-add.php:109
+msgid "Your session has expired. Please refresh the page and try again."
+msgstr ""

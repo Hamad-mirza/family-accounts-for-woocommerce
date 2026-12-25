@@ -1,0 +1,112 @@
+.fawc {
+	container-type: inline-size;
+	margin: 20px 0;
+	padding: 15px;
+	background: #f8f9fa;
+	border: 1px solid #dee2e6;
+	border-radius: 3px;
+}
+.fawc h2,
+.fawc h3 {
+	margin-top: 0;
+}
+.fawc-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 20px 0;
+}
+.fawc-table th,
+.fawc-table td {
+	padding: 10px;
+	border: 1px solid #dee2e6;
+	text-align: left;
+}
+.fawc-table th {
+	background: #f1f3f5;
+}
+.fawc-actions .button {
+	display: inline-block;
+	margin: 2px;
+}
+.fawc-actions form {
+	display: inline-block;
+	margin: 0;
+}
+.fawc .fawc-form label,
+.fawc-dialog .fawc-form label {
+	display: block;
+	float: none;
+	width: auto;
+	margin: 0 0 5px;
+	font-size: 1rem;
+	text-align: start;
+}
+.fawc .fawc-form p {
+	margin: 0 0 14px;
+}
+.fawc .fawc-form input:not([type="hidden"]),
+.fawc .fawc-form select,
+.fawc-dialog .fawc-form input:not([type="hidden"]),
+.fawc-dialog .fawc-form select {
+	float: none;
+	font-size: 1rem;
+	width: 100%;
+	max-width: 400px;
+	padding: 8px;
+	box-sizing: border-box;
+}
+.fawc-message {
+	padding: 10px 12px;
+	margin-bottom: 20px;
+	color: #1f2937;
+	background: #e7f5ea;
+	border-left: 4px solid #2e7d32;
+}
+.fawc-message.is-error {
+	background: #fdecea;
+	border-color: #c62828;
+}
+/* Stack the table when its own column is narrow, whatever the screen size. */
+@container (max-width: 640px) {
+	.fawc-table thead {
+		display: none;
+	}
+	.fawc-table tr {
+		display: block;
+		margin-bottom: 15px;
+		border: 1px solid #dee2e6;
+	}
+	.fawc-table td {
+		display: block;
+		border: 0;
+	}
+	.fawc-table td[data-label]::before {
+		content: attr(data-label) ": ";
+		font-weight: 700;
+	}
+}
+.fawc-add {
+	margin: 0 0 20px;
+}
+.fawc-dialog {
+	width: min(440px, calc(100vw - 32px));
+	padding: 24px;
+	color: #1f2937;
+	background: #fff;
+	border: 0;
+	border-radius: 6px;
+	box-sizing: border-box;
+}
+.fawc-dialog::backdrop {
+	background: rgba(0, 0, 0, 0.5);
+}
+.fawc-dialog h3 {
+	margin-top: 0;
+	color: inherit;
+}
+.fawc-dialog p {
+	margin: 0 0 14px;
+}
+.fawc-dialog [hidden] {
+	display: none;
+}
